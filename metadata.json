@@ -1,0 +1,7 @@
+{
+  "name": "ABC Magic Learning",
+  "description": "A fun, interactive, and educational alphabet learning application designed specifically for toddlers with bright colors and animations.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
